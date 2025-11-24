@@ -1,0 +1,44 @@
+.login-con{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    background-color: #f0f0f0;
+    width: 100vw;
+}
+
+h1{
+    margin-bottom: 20px;
+    color: #333;
+
+}
+.form-el{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    background-color: #fff;
+    height: fit-content;
+    width: 400px;
+}
+.username-con{
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+.label-el{
+    font-weight: bold;
+    color: #555;
+}
+.input-el{
+    padding: 8px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+    font-size: 16px;
+    margin-left: 10px;
+}

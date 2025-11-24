@@ -1,0 +1,7 @@
+post http://localhost:3000/register
+Content-Type: application/json
+
+{
+  "username": "user2",
+  "password": "123456"
+}
